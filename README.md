@@ -1,10 +1,22 @@
-# DSW Community Tools
+# DSW Community Resource Hub
 
 *Community-based tools, scripts, and more to hack & work with [Data Stewardship Wizard (DSW)](https://ds-wizard.prg)*
 
 ## Tools
 
 *No tools yet listed*
+
+## Tips & tricks
+
+*Wiki pages*
+
+## Custom build Knowledge Models for specific cases
+
+*Knowledge Models (KMs) intended for the general public are published in the [DSW registry](https://registry.ds-wizard.org/knowledge-models). This section contains KMs addressing specific use cases.*
+
+## Custom build Document templates for specific cases
+
+*Document templates (DTs) intended for the general public are published in the [DSW registry](https://registry.ds-wizard.org/document-templates). This section contains DTs addressing specific use cases.*
 
 ## Contributing
 
